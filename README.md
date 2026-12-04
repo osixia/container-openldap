@@ -121,6 +121,10 @@ docker run --rm osixia/openldap:2.6.15 --help # osixia/baseimage options
 docker run --rm osixia/openldap:2.6.15 -x openldap -- --help # slapd command-line options
 ```
 
+You can also deploy it on your own server with Appdonia:
+
+[![Deploy on Appdonia](https://appdonia.com/images/badges/deploy-on-appdonia.svg)](https://appdonia.com/self-host/openldap)
+
 ## 🛟 Backup / Restore
 
 The image includes the `openldap-ctl` helper with `backup` and `restore` commands.
